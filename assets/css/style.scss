@@ -1,0 +1,11 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.container-lg.markdown-body {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 800px;
+  margin-inline: auto;
+}

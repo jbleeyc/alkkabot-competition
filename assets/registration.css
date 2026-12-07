@@ -27,6 +27,8 @@
   top: 1rem;
   right: 1rem;
   z-index: 1000;
+  padding: 0.85rem 1.3rem;
+  font-size: 1.25rem;
   background: #b91c1c;
 }
 
@@ -72,12 +74,13 @@
 
 .competition-registration-actions {
   display: flex;
+  flex-flow: row nowrap;
   align-items: center;
   gap: 0.5rem;
 }
 
 @media (max-width: 40rem) {
   .competition-title {
-    padding-top: 2rem;
+    padding-top: 3rem;
   }
 }

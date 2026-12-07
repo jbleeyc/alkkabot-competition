@@ -13,7 +13,7 @@ registration_email: jblee@yc.ac.kr
 <link rel="stylesheet" href="assets/registration.css">
 
 <div class="competition-poster">
-  <img src="assets/robot-alkkagi-poster-yeonam.png"
+  <img src="assets/robot-alkkagi-poster-yeonam-qr.png"
        alt="연암공대 로봇알까기대회 홍보 포스터">
 </div>
 
