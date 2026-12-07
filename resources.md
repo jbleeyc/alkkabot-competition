@@ -4,7 +4,7 @@ title: 자료실
 project_repository_url: ''
 ---
 
-[대회 소개](./)
+[홈페이지로 가기](./)
 
 # 자료실
 

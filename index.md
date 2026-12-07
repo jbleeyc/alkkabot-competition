@@ -33,11 +33,13 @@ registration_email: jblee@yc.ac.kr
     </fieldset>
     <label for="department">소속학과</label>
     <input id="department" name="department" type="text" pattern=".*\S.*" required>
-    <p>오른쪽 위의 ‘참가신청’을 누르면 입력한 내용이 메일 앱에 채워집니다. 받는 주소는
+    <p>‘완료’를 누르면 입력한 내용이 메일 앱에 채워집니다. 받는 주소는
       <a href="mailto:{{ page.registration_email | escape }}">{{ page.registration_email | escape }}</a>입니다.
       메일 앱에서 전송해 주세요.</p>
-    <button type="submit" class="competition-registration-submit">참가신청</button>
-    <a href="#registration-open">닫기</a>
+    <div class="competition-registration-actions">
+      <button type="submit" class="competition-registration-submit">완료</button>
+      <a href="#registration-open" class="competition-registration-close">취소</a>
+    </div>
   </form>
 </section>
 
