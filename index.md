@@ -49,6 +49,8 @@ registration_email: jblee@yc.ac.kr
 
 <script src="assets/registration.js" defer></script>
 
+<h3>궁금한 점은 <a href="mailto:jblee@yc.ac.kr">jblee@yc.ac.kr</a>로 문의바랍니다. </h3>
+
 - [대회 안내](guide.html)
 - [경기 규칙·규정](rules.html)
 - [참가 현황](teams.html)
